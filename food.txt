@@ -1,0 +1,19 @@
+Fruits: Apple, Banana, Orange, Mango
+
+Vegetables: Carrot, Spinach, Broccoli
+
+Low Calorie: Salad, Oats
+
+High Fat: Burger, Pizza
+
+Protein: Chicken Breast, Egg, Paneer
+
+Carbs: Rice, Bread, Pasta
+
+Junk: Chips, Cake
+
+Beverages: Tea, Coffee, Milk, Orange Juice, Smoothie
+
+Breakfast: Pancake, Omelette, Poha
+
+Meals: Dal, Curry, Roti

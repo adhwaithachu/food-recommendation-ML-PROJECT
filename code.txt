@@ -1,0 +1,10 @@
+cd backend
+del food.db
+python create_db.py
+##  ✅ Database created successfully with more foods  ##
+python app.py
+
+
+
+
+cheat code-"inventor"

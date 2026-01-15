@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>🍽️ Food Recommendation System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🍽️ Food Recommendation System</h1>
+
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search food or type goal...">
+    <button id="searchBtn">Search</button>
+</div>
+
+<div class="goal-buttons">
+    <button onclick="goalSearch('weight_loss')">🔥 Weight Loss</button>
+    <button onclick="goalSearch('muscle_gain')">💪 Muscle Gain</button>
+    <button onclick="goalSearch('energy')">⚡ Energy Boost</button>
+</div>
+
+<!-- Inventor Section -->
+<div id="inventorSection" class="inventor-card hidden">
+    <h2>👨‍💻 INVENTOR</h2>
+    <p class="inventor-name">ADHWAITH K MADHU</p>
+</div>
+
+<!-- Results -->
+<div id="results" class="results"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
